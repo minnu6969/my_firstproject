@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grid Layout Cards</title>
+</head>
+
+<body>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#953632;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:20px;
+}
+
+.container{
+    width:100%;
+    max-width:1000px;
+}
+
+.grid{
+    display:grid;
+
+    /* GRID LAYOUT */
+    grid-template-columns: repeat(2fr, 1fr);
+
+    gap:20px;
+}
+
+.card{
+    background:#2e0b0b;
+    border-radius:20px;
+    padding:25px;
+    min-height:180px;
+    transition:0.3s;
+    border:1px solid #540f0f;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h2{
+    margin-bottom:15px;
+    font-size:24px;
+}
+
+.card p{
+    color:#e7dada;
+    line-height:1.6;
+}
+
+/* Different Sizes */
+.big{
+    grid-column:span 2;
+    min-height:220px;
+}
+
+.small{
+    min-height:180px;
+}
+
+.light{
+    background:#f5f5f5;
+    color:rgb(23, 12, 12);
+}
+
+.light p{
+    color:#150202;
+}
+
+/* Mobile Responsive */
+@media(max-width:700px){
+
+    .grid{
+        grid-template-columns: 1fr;
+    }
+
+    .big{
+        grid-column:span 1;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="grid">
+
+        <div class="card big">
+            <h2>item1</h2>
+            <p>
+            
+            </p> 
+        </div>
+
+        <div class="card small">
+            <h2>item2</h2>
+            <p>
+
+            </p>
+        </div>
+
+        <div class="card small">
+            <h2>item3</h2>
+            <p>
+        
+            </p>
+        </div>
+
+        <div class="card light">
+            <h2>item4</h2>
+            <p>
+    
+            </p>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

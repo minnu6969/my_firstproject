@@ -1,0 +1,12 @@
+<style>
+nav_bar{
+    display:flex;
+    flex-direction: row;
+    justify-content:space-around;
+    box-shadow:0cap;
+}
+links-nav{
+    display:flex;
+    gap:10px;
+}
+</style>
